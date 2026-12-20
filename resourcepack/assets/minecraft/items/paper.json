@@ -1,0 +1,83 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "entries": [
+      {
+        "threshold": 7301,
+        "model": {
+          "type": "minecraft:model",
+          "model": "throwingdisc:item/wooden_throwing_disc"
+        }
+      },
+      {
+        "threshold": 7302,
+        "model": {
+          "type": "minecraft:model",
+          "model": "throwingdisc:item/stone_throwing_disc"
+        }
+      },
+      {
+        "threshold": 7303,
+        "model": {
+          "type": "minecraft:model",
+          "model": "throwingdisc:item/coal_throwing_disc"
+        }
+      },
+      {
+        "threshold": 7304,
+        "model": {
+          "type": "minecraft:model",
+          "model": "throwingdisc:item/copper_throwing_disc"
+        }
+      },
+      {
+        "threshold": 7305,
+        "model": {
+          "type": "minecraft:model",
+          "model": "throwingdisc:item/iron_throwing_disc"
+        }
+      },
+      {
+        "threshold": 7306,
+        "model": {
+          "type": "minecraft:model",
+          "model": "throwingdisc:item/gold_throwing_disc"
+        }
+      },
+      {
+        "threshold": 7307,
+        "model": {
+          "type": "minecraft:model",
+          "model": "throwingdisc:item/diamond_throwing_disc"
+        }
+      },
+      {
+        "threshold": 7308,
+        "model": {
+          "type": "minecraft:model",
+          "model": "throwingdisc:item/netherite_throwing_disc"
+        }
+      },
+      {
+        "threshold": 7309,
+        "model": {
+          "type": "minecraft:model",
+          "model": "throwingdisc:item/god_throwing_disc"
+        }
+      },
+      {
+        "threshold": 7309.5,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/paper"
+    }
+  }
+}

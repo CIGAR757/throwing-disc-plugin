@@ -1,0 +1,26 @@
+# ThrowingDisc 2.0 - discs upgrade on kills, like the video.
+# Tiers: wooden -> stone -> coal -> copper -> iron -> gold -> diamond -> netherite -> god
+
+# Total kills a disc needs to reach each tier (wooden is 0).
+kills-required:
+  stone: 1
+  coal: 2
+  copper: 3
+  iron: 4
+  gold: 5
+  diamond: 6
+  netherite: 7
+  god: 9
+
+# false = only player kills count (as in the video). true = mob kills count too.
+count-mob-kills: false
+
+# Everyone starts with a Wooden disc.
+give-wooden-disc-on-first-join: true
+# Give a new Wooden disc on respawn if the player has no disc at all.
+give-wooden-disc-on-respawn-if-missing: true
+
+# Players killed by a God disc (or its shadow discs) get banned.
+god-disc-bans-on-player-kill: true
+# Ban length in minutes. 0 = permanent (like the video).
+god-disc-ban-minutes: 15

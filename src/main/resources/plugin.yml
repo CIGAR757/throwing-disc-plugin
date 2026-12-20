@@ -1,0 +1,14 @@
+name: ThrowingDisc
+version: '${version}'
+main: com.example.throwingdisc.ThrowingDiscPlugin
+api-version: '${apiVersion}'
+description: Tiered throwing discs that upgrade on kills.
+commands:
+  tdisc:
+    description: Throwing disc admin command
+    usage: /tdisc <give|upgrade|degrade|ban|reload>
+    permission: throwingdisc.admin
+permissions:
+  throwingdisc.admin:
+    description: Allows /tdisc
+    default: op

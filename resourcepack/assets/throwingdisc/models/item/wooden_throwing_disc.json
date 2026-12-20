@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "throwingdisc:item/wooden_throwing_disc"
+  }
+}

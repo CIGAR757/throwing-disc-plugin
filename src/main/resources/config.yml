@@ -24,3 +24,21 @@ give-wooden-disc-on-respawn-if-missing: true
 god-disc-bans-on-player-kill: true
 # Ban length in minutes. 0 = permanent (like the video).
 god-disc-ban-minutes: 15
+
+# Server resource pack (the disc textures). Sent to every player on every join.
+# If the download fails, the plugin retries automatically before giving up.
+# The pack zips are hosted in this GitHub repository (it must stay public).
+resource-pack:
+  enabled: true
+  # true = players who decline, or whose download still fails after every retry, are kicked.
+  required: true
+  # How many times to retry a failed download (2-3 is usually enough).
+  max-retries: 3
+  retry-delay-seconds: 3
+  prompt: "Throwing Disc textures"
+  # Pack for 1.21.11 servers. sha1 = output of: sha1sum pack/throwing-disc-pack-v5.zip
+  url-1_21_11: "https://raw.githubusercontent.com/CIGAR757/throwing-disc-plugin/main/pack/throwing-disc-pack-v5.zip"
+  sha1-1_21_11: "2cb70e37de90cf386677b640d4ec6785c1ad1006"
+  # Pack for 26.x servers (v5 works on every version; replace if you make a separate pack).
+  url-26_2: "https://raw.githubusercontent.com/CIGAR757/throwing-disc-plugin/main/pack/throwing-disc-pack-v5.zip"
+  sha1-26_2: "2cb70e37de90cf386677b640d4ec6785c1ad1006"

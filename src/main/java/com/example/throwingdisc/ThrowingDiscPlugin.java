@@ -31,6 +31,7 @@ import java.util.logging.Level;
 public final class ThrowingDiscPlugin extends JavaPlugin {
 
     public volatile boolean discDamage;
+    private ResourcePackManager resourcePacks;
     private final Set<FlyingDisc> flights = new HashSet<>();
     private final Set<ShadowDisc> shadows = new HashSet<>();
     private final Map<UUID, Long> lastThrow = new HashMap<>();
@@ -78,6 +79,9 @@ public final class ThrowingDiscPlugin extends JavaPlugin {
             for (Player p : Bukkit.getOnlinePlayers()) DiscAdvancements.scan(p);
         }, 40L, 20L);
         Bukkit.getPluginManager().registerEvents(new DiscListener(this), this);
+        resourcePacks = new ResourcePackManager(this);
+        resourcePacks.load(getConfig());
+        Bukkit.getPluginManager().registerEvents(resourcePacks, this);
         for (Player p : Bukkit.getOnlinePlayers()) refreshDiscs(p);
     }
 
@@ -284,6 +288,7 @@ public final class ThrowingDiscPlugin extends JavaPlugin {
             case "reload" -> {
                 reloadConfig();
                 DiscConfig.load(getConfig());
+                resourcePacks.load(getConfig());
                 for (Player p : Bukkit.getOnlinePlayers()) refreshDiscs(p);
                 sender.sendMessage("ThrowingDisc config reloaded.");
             }
